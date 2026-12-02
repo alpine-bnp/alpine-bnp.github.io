@@ -1,4 +1,5 @@
 {
+  "posterSubmissionUrl": "https://forms.gle/iDZwvmr6DAcTeJ867",
   "registration": {
     "fee": null,
     "inclusions": null,
@@ -87,10 +88,6 @@
         {
           "period": "Evening",
           "title": "Dinner"
-        },
-        {
-          "period": "After dinner",
-          "title": "Poster session"
         }
       ]
     },
@@ -118,10 +115,6 @@
         {
           "period": "Evening",
           "title": "Dinner"
-        },
-        {
-          "period": "After dinner",
-          "title": "Poster session"
         }
       ]
     },

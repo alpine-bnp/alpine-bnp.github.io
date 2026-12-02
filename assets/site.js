@@ -13,7 +13,8 @@ if (menu && navigation) {
     const anchor = event.target.closest('a');
     if (!anchor) return;
     setOpen(false);
-    const destination = document.querySelector(anchor.getAttribute('href'));
+    const href = anchor.getAttribute('href');
+    const destination = href?.startsWith('#') ? document.getElementById(href.slice(1)) : null;
     if (destination) {
       destination.setAttribute('tabindex', '-1');
       destination.focus({ preventScroll: true });

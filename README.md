@@ -1,6 +1,6 @@
 # Alpine BNP 2027
 
-The workshop's **single-page website**, with its original layout, colours, photography and mobile navigation. The public site is [alpine-bnp.github.io](https://alpine-bnp.github.io/). The earlier [private one-page preview](https://alpine-bnp-2027-one-page.berahamario.chatgpt.site) remains available separately.
+The workshop website has a homepage and a dedicated poster submission page. The public site is [alpine-bnp.github.io](https://alpine-bnp.github.io/). The earlier [private one-page preview](https://alpine-bnp-2027-one-page.berahamario.chatgpt.site) remains available separately.
 
 ## Editing the website
 
@@ -10,7 +10,7 @@ The workshop's **single-page website**, with its original layout, colours, photo
 - Edit [`content/workshop.json`](content/workshop.json) for the programme, organisers, registration fee, hiking specifications, links and confirmed supporters.
 - See [`content/README.md`](content/README.md) for the editing instructions.
 
-On GitHub, open a content file and select the pencil icon. Change the text, choose **Commit changes**, then **Create a new branch** and **Propose changes**. A collaborator can review the pull request before it is merged. Each commit and pull request runs an automatic check of the page links and assets. Once merged into `main`, GitHub Actions builds and publishes the one-page site. Content edits do not change the earlier Sites preview.
+On GitHub, open a content file and select the pencil icon. Change the text, choose **Commit changes**, then **Create a new branch** and **Propose changes**. A collaborator can review the pull request before it is merged. Each commit and pull request runs an automatic check of the page links and assets. Once merged into `main`, GitHub Actions builds and publishes the site. Content edits do not change the earlier Sites preview.
 
 ## Collaboration
 

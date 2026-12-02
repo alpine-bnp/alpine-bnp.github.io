@@ -68,6 +68,54 @@ Bergamo Alps, Italy
 
 Lake Barbellino and the surrounding mountain slopes in the Orobie Alps
 
+## poster-call-heading
+
+Call for posters
+
+## poster-call-introduction
+
+We invite poster submissions on Bayesian nonparametrics and related areas.
+
+## poster-call-link
+
+Submit a poster abstract
+
+## poster-submission-description
+
+Submit a poster abstract for Alpine BNP 2027 at Ostello Antonio Curò in the Bergamo Alps.
+
+## poster-deadline-label
+
+Submission deadline
+
+## poster-deadline
+
+31 January 2027
+
+## poster-decisions-label
+
+Decision notification
+
+## poster-decisions
+
+By mid-February 2027
+
+## poster-form-link
+
+Open the submission form
+
+## poster-venue-note
+
+The venue is reached on foot, and accommodation is in shared rooms.
+
+## poster-venue-link
+
+Venue and hiking information
+
+## poster-contact
+
+Questions about poster submissions?
+
 ## about-heading
 
 The meeting
@@ -82,7 +130,7 @@ Alpine BNP is a small scientific meeting devoted to Bayesian nonparametrics and 
 
 ## about-paragraph-two
 
-The informal format combines invited and contributed talks, poster sessions, shared meals and time outdoors, with space for conversations beyond the scientific sessions.
+The informal format combines invited talks, shared meals and time outdoors, with space for conversations beyond the scientific sessions.
 
 ## programme-note
 

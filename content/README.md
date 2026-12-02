@@ -20,6 +20,7 @@ The file includes the page title and description, navigation labels, main text, 
 
 The sections are:
 
+- `posterSubmissionUrl`: the public form link on the submission page. Set it to `null` to hide the call and its submission page. Edit the wording, deadline and decision timing in `page.md`.
 - `days`: each day's date and events. Edit each event's `period` and `title` to change the visible programme. The compact schedule does not show descriptions or speaker details.
 - `registration`: the fee appears as `TBD` while `fee` is `null`. The other stored registration fields are not displayed in the current layout; the notice in `page.md` says registration is not open yet.
 - `hiking`: distance, elevation gain, hiking time, difficulty, footwear and equipment.
